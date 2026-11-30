@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <title>Proyecto | Matias Gonzalez</title>
-    <link rel="stylesheet" href="estilo.css?v=12">
+    <link rel="stylesheet" href="estilo.css?v=14">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         body {
@@ -264,7 +264,7 @@
 
     <script src="estrellas.js?v=12"></script>
     <script src="script.js?v=12"></script>
-    <script src="proyectos.js?v=12"></script>
+    <script src="proyectos.js?v=15"></script>
     <script>
         const params = new URLSearchParams(window.location.search);
         let indice = proyectos.findIndex(p => p.id === params.get("id"));
@@ -329,8 +329,8 @@
                     <div class="botones-proyecto">
                         ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener" class="btn-volver">
                             <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver sitio <span class="overlay"></span></a>` : ""}
-                        <a href="${p.repo}" target="_blank" rel="noopener" class="btn-volver">
-                            <i class="fa-brands fa-github"></i> Ver código <span class="overlay"></span></a>
+                        ${p.repo ? `<a href="${p.repo}" target="_blank" rel="noopener" class="btn-volver">
+                            <i class="fa-brands fa-github"></i> Ver código <span class="overlay"></span></a>` : ""}
                         <a href="index.html#portfolio" class="btn-volver">
                             <i class="fa-solid fa-arrow-left"></i> Volver al Portfolio <span class="overlay"></span></a>
                         <button class="btn-volver" onclick="navegarProyecto(-1)">

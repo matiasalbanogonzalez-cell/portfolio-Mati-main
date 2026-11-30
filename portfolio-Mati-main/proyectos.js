@@ -8,6 +8,64 @@ const GITHUB = "https://github.com/matiasalbanogonzalez-cell/";
 
 const proyectos = [
     {
+        id: "overclock",
+        titulo: "Overclock · Tienda gamer",
+        categoria: "Full Stack · Next.js + Mercado Pago",
+        descripcion: "Tienda online de periféricos y equipos para streaming. Tiene catálogo con categorías y buscador, carrito, checkout con Mercado Pago (Checkout Pro) y aviso por mail de cada compra. Incluye un panel de administración con resumen de ventas, gestión de pedidos y alta de productos con fotos.",
+        tecnologias: ["Next.js 16", "TypeScript", "Tailwind CSS", "Drizzle ORM", "PostgreSQL", "Mercado Pago", "Zustand"],
+        repo: GITHUB + "overclock-store",
+        demo: "",
+        pantallas: [
+            { titulo: "Inicio", texto: "Portada de la tienda con categorías, destacados y los beneficios de compra." },
+            { titulo: "Producto", texto: "Precio con descuento, cuotas con Mercado Pago, stock y especificaciones técnicas." },
+            { titulo: "Carrito", texto: "Cantidades editables, envío gratis según el monto y total actualizado al instante." },
+            { titulo: "Pago", texto: "Checkout con Mercado Pago; en modo demo se puede aprobar o rechazar el pago para probar cada caso." },
+            { titulo: "Compra confirmada", texto: "Detalle del pedido y datos de envío; el cliente recibe un mail con el resumen." },
+            { titulo: "Panel: resumen", texto: "Ventas de los últimos 30 días, ticket promedio, gráfico de ventas por día y alertas de stock bajo." },
+            { titulo: "Panel: pedidos", texto: "Todos los pedidos con buscador y filtro por estado: pagado, enviado, entregado, rechazado…" },
+            { titulo: "Panel: productos", texto: "ABM de productos con precio, stock, categoría, fotos y estado de publicación." },
+            { titulo: "Versión celular", texto: "Diseño responsive pensado para comprar desde el teléfono." }
+        ]
+    },
+    {
+        id: "cochera",
+        titulo: "Cochera Cubierta · Hotel Eleton",
+        categoria: "Full Stack · Next.js + Supabase",
+        descripcion: "Sistema interno para manejar la cochera cubierta de un hotel, hecho a partir de la planilla en papel que usaba la guardia. Muestra el plano con cada lugar libre, ocupado, bloqueado o reservado para suites; registra ingresos, pagos y salidas; ubica autos en los pasillos en temporada alta y guarda un registro de cambios que nadie puede editar. Cada área (recepción, reservas, seguridad, valet) tiene sus propios permisos.",
+        tecnologias: ["Next.js 16", "React 19", "TypeScript", "Supabase", "PostgreSQL", "Zod", "Vitest"],
+        repo: GITHUB + "cochera_eleton",
+        demo: "",
+        pantallas: [
+            { titulo: "Plano de la cochera", texto: "Cada lugar con patente, habitación y fecha de salida; colores por estado y contadores del día arriba." },
+            { titulo: "Ficha del auto", texto: "Datos del huésped y del vehículo, noches, total, pagos por medio y saldo pendiente, más notas y fotos." },
+            { titulo: "Reservas", texto: "Listado con buscador y filtros (en cochera, próximas, con saldo, finalizadas) y descarga a Excel." },
+            { titulo: "Registro de cambios", texto: "Quién hizo qué y cuándo, filtrable por área. Lo escribe la base con triggers y no se puede modificar." },
+            { titulo: "Configuración", texto: "Tarifa por noche, cocheras de suites, hora de salida y el plano editable igual que la planilla de guardia." },
+            { titulo: "Versión celular", texto: "Pensada para usarla desde el teléfono en la cochera; los autos de pasillo se arrastran con el dedo." }
+        ]
+    },
+    {
+        id: "elit",
+        titulo: "Elit Peluquería",
+        categoria: "Full Stack · React + Supabase",
+        descripcion: "Sitio y sistema de turnos para una peluquería. La landing muestra servicios, equipo y la propuesta del salón, y tiene una reserva online en pasos: servicio, profesional, fecha, horario disponible y datos del cliente. Los horarios libres se calculan según la duración del servicio, la agenda de cada profesional y los turnos ya tomados. El salón tiene un panel para confirmar turnos, cargar servicios y profesionales y bloquear días.",
+        tecnologias: ["React 19", "Vite", "Tailwind CSS", "Supabase", "PostgreSQL", "React Hook Form", "Zod"],
+        repo: "",
+        demo: "",
+        pantallas: [
+            { titulo: "Inicio", texto: "Portada del salón con llamado a reservar turno." },
+            { titulo: "Servicios", texto: "Servicios con precio y duración, filtrables por categoría; se cargan desde la base." },
+            { titulo: "La experiencia", texto: "Sección institucional del salón." },
+            { titulo: "Reserva: servicio", texto: "Primer paso del asistente de reserva, con precio y duración de cada servicio." },
+            { titulo: "Reserva: horario", texto: "Solo aparecen los horarios libres: se descuentan los turnos tomados y los días bloqueados." },
+            { titulo: "Reserva: resumen", texto: "Revisión del turno antes de confirmarlo; después se avisa por WhatsApp." },
+            { titulo: "Panel: turnos", texto: "Turnos del salón con filtro por fecha y estado, y contadores de pendientes y confirmados." },
+            { titulo: "Panel: horarios", texto: "Semana laboral de cada profesional y bloqueo de días por feriados o vacaciones." },
+            { titulo: "Panel: contenido", texto: "Alta y edición de servicios y profesionales, con subida de imágenes." },
+            { titulo: "Versión celular", texto: "Diseño mobile first con botón fijo para reservar." }
+        ]
+    },
+    {
         id: "eleton",
         titulo: "Eleton Digital Guest",
         categoria: "Full Stack · React + Node",
@@ -29,35 +87,36 @@ const proyectos = [
         ]
     },
     {
-        id: "turnos-medicos",
-        titulo: "Sistema de Turnos Médicos",
-        categoria: "Full Stack · Node + MongoDB",
-        descripcion: "Trabajo final de Programación 2. Sistema para gestionar pacientes, profesionales y turnos médicos, con registro, inicio de sesión y permisos por rol: el administrador ve todo y cada paciente solo sus turnos. El backend está organizado en capas y tiene tests de integración.",
-        tecnologias: ["Node.js", "Express", "MongoDB", "Mongoose", "JWT", "bcrypt", "Jest"],
-        repo: GITHUB + "sistema-turnos-medicos",
+        id: "lune-nails",
+        titulo: "Lune Nails",
+        categoria: "Frontend · Landing page",
+        descripcion: "Landing premium para un estudio de uñas, con animaciones, servicios con precios, galería de diseños filtrable por técnica, carrusel de reseñas, formulario de reserva que confirma por WhatsApp y sección de contacto. Tiene empezada una API con Node.js, Express y MongoDB para guardar las reservas.",
+        tecnologias: ["HTML", "CSS", "JavaScript", "Node.js", "Express", "MongoDB"],
+        repo: "",
         demo: "",
         pantallas: [
-            { titulo: "Inicio de sesión", texto: "Login con email y contraseña; el token JWT se guarda para las siguientes consultas." },
-            { titulo: "Registro", texto: "Alta de pacientes nuevos con contraseña encriptada con bcrypt." },
-            { titulo: "Dashboard", texto: "Totales de profesionales, turnos y pacientes, y la tabla de los últimos turnos." },
-            { titulo: "Mis turnos", texto: "Listado de turnos con especialidad, fecha, hora y estado." },
-            { titulo: "Sacar turno", texto: "Formulario que filtra los profesionales según la especialidad elegida." },
-            { titulo: "Profesionales", texto: "ABM de profesionales con matrícula y consultorio (solo administradores)." }
+            { titulo: "Inicio", texto: "Hero animado con fondo de estrellas, llamado a reservar y redes flotantes." },
+            { titulo: "Servicios", texto: "Tarjetas de servicios con precio desde y el más pedido destacado." },
+            { titulo: "Galería", texto: "Diseños filtrables por técnica: gel, nail art, francesitas, soft gel y kapping." },
+            { titulo: "Reseñas", texto: "Carrusel de opiniones de clientas." },
+            { titulo: "Reservar turno", texto: "Formulario con servicio, fecha, horario y notas, que se confirma por WhatsApp." },
+            { titulo: "Contacto", texto: "Dirección, horarios, WhatsApp e Instagram, con acceso al mapa." },
+            { titulo: "Versión celular", texto: "Diseño responsive con menú adaptado al teléfono." }
         ]
     },
     {
-        id: "turnos-api",
-        titulo: "Turnos Médicos · Clean Architecture",
-        categoria: "Backend · API REST",
-        descripcion: "API REST de turnos médicos organizada en capas (rutas, controladores, servicios y modelos), con validación de datos usando Joi, middlewares de autenticación y autorización, manejo de errores centralizado y tests con Jest y Supertest. Tiene un frontend simple para probarla.",
-        tecnologias: ["Node.js", "Express", "MongoDB", "Joi", "JWT", "Jest", "Supertest"],
-        repo: GITHUB + "turnos-medicos",
+        id: "dino-salto",
+        titulo: "Dino Salto",
+        categoria: "Android · Kotlin",
+        descripcion: "Juego para Android que hice para mi hija, inspirado en el dinosaurio de Chrome. Una dina con moño corre por el desierto: salta cactus, vuela con doble salto, baja en picada, junta estrellas para ganar vidas y esquiva pterodáctilos. Todo está dibujado con código, sin imágenes, y se adapta a cualquier pantalla.",
+        tecnologias: ["Kotlin", "Android SDK", "SurfaceView", "Canvas", "SoundPool"],
+        repo: GITHUB + "JuegoDino",
         demo: "",
         pantallas: [
-            { titulo: "Inicio de sesión", texto: "Autenticación contra la API y acceso al panel del paciente." },
-            { titulo: "Registro", texto: "Alta de usuario con los datos validados por Joi en el servidor." },
-            { titulo: "Mis turnos", texto: "Turnos del paciente con un color por estado: confirmado, pendiente o cancelado." },
-            { titulo: "Crear turno", texto: "Nuevo turno con fecha, hora, profesional, especialidad y motivo." }
+            { titulo: "Inicio", texto: "Pantalla de inicio con las instrucciones: tocar para saltar, otra vez para volar y otra para bajar en picada." },
+            { titulo: "Estrellas", texto: "Cada estrella suma puntos; con 10 se gana una vida extra." },
+            { titulo: "Doble salto", texto: "Aleteo en el aire para esquivar a los pterodáctilos, que aparecen a medida que sube el puntaje." },
+            { titulo: "Festejo", texto: "Cada 100 puntos hay confeti y un mensaje de aliento; el récord queda guardado en el celular." }
         ]
     },
     {
@@ -102,33 +161,6 @@ const proyectos = [
             { titulo: "Cargar movimiento", texto: "Descripción y monto con formato de miles automático en pesos argentinos." },
             { titulo: "Saldo e historial", texto: "Saldo, total de ingresos y de gastos, y el historial sincronizado en tiempo real." },
             { titulo: "Versión celular", texto: "Pensada para cargar gastos rápido desde el teléfono." }
-        ]
-    },
-    {
-        id: "lista-tareas",
-        titulo: "Mis Listas",
-        categoria: "JavaScript · Firebase",
-        descripcion: "Herramienta de productividad con dos listas, una de tareas y otra del súper. Los ítems se guardan en Firebase, así que no se pierden al recargar la página. Está publicada en Firebase Hosting.",
-        tecnologias: ["JavaScript", "Firebase Firestore", "HTML", "CSS"],
-        repo: GITHUB + "lista_tarea.js",
-        demo: "https://lista-de-tareas-d29ca.web.app",
-        pantallas: [
-            { titulo: "Tareas y súper", texto: "Dos listas independientes que cargan los datos guardados." },
-            { titulo: "Agregar ítem", texto: "El ítem nuevo se guarda en Firestore y aparece en la lista al instante." },
-            { titulo: "Versión celular", texto: "Las listas se apilan para usarlas con una mano." }
-        ]
-    },
-    {
-        id: "parcial-js",
-        titulo: "Parcial Programación Web 2",
-        categoria: "JavaScript",
-        descripcion: "Parcial resuelto con JavaScript puro: evaluador de notas, generador de tablas de multiplicar y analizador de números, con validación de lo que ingresa el usuario.",
-        tecnologias: ["JavaScript", "HTML", "CSS"],
-        repo: GITHUB + "stackblitz-Parcial.JS",
-        demo: "",
-        pantallas: [
-            { titulo: "Ejercicios", texto: "Los tres ejercicios, cada uno con su entrada y su botón." },
-            { titulo: "Resultados", texto: "Nota evaluada, tabla del 7 generada y análisis del número 24 (par y positivo)." }
         ]
     }
 ];
