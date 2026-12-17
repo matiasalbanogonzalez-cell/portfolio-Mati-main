@@ -885,6 +885,13 @@ footer .redes {
     margin-bottom: 20px;
 }
 
+footer .firma {
+    margin: 0;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.55);
+    letter-spacing: 0.5px;
+}
+
 footer .redes a {
     color: #fff;
     display: inline-block;
